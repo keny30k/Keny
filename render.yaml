@@ -1,0 +1,20 @@
+services:
+  - type: web
+    name: nobody-md
+    runtime: docker
+    repo: https://github.com/YOUR_USERNAME/NOBODY-MD
+    plan: free
+    dockerfilePath: ./Dockerfile
+    envVars:
+      - key: SESSION_ID
+        sync: false
+      - key: PREFIX
+        value: .
+      - key: BOT_NAME
+        value: NOBODY-MD
+      - key: OWNER_NUMBER
+        value: 50955250705
+      - key: OWNER_NAME
+        value: NOBODY
+      - key: MODE
+        value: private

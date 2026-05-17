@@ -1,0 +1,60 @@
+{
+  "name": "NOBODY-MD",
+  "description": "NOBODY-MD - Advanced WhatsApp Bot",
+  "logo": "https://i.postimg.cc/wT5NYFWR/IMG-5424.jpg",
+  "keywords": ["whatsapp-bot", "baileys", "nobody"],
+  "success_url": "/",
+  "stack": "container",
+  "env": {
+    "SESSION_ID": {
+      "description": "Your WhatsApp session ID (leave empty for QR code)",
+      "required": false,
+      "value": ""
+    },
+    "PREFIX": {
+      "description": "Bot command prefix",
+      "required": false,
+      "value": "."
+    },
+    "BOT_NAME": {
+      "description": "Bot display name",
+      "required": false,
+      "value": "NOBODY-MD"
+    },
+    "OWNER_NUMBER": {
+      "description": "Bot owner number",
+      "required": false,
+      "value": "50955250705"
+    },
+    "OWNER_NAME": {
+      "description": "Bot owner name",
+      "required": false,
+      "value": "NOBODY"
+    },
+    "MODE": {
+      "description": "Bot mode (public/private)",
+      "required": false,
+      "value": "Private"
+    },
+    "ALWAYS_ONLINE": {
+      "description": "Keep bot always online",
+      "required": false,
+      "value": "true"
+    },
+    "READ_MESSAGE": {
+      "description": "Auto read incoming messages",
+      "required": false,
+      "value": "false"
+    },
+    "WELCOME": {
+      "description": "Welcome/Goodbye messages in groups",
+      "required": false,
+      "value": "true"
+    },
+    "ANTI_LINK": {
+      "description": "Auto delete group links",
+      "required": false,
+      "value": "true"
+    }
+  }
+}
